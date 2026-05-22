@@ -1,0 +1,26 @@
+
+body {
+    background:linear-gradient(to bottom, purple, blue) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    height: 100%;
+    min-height: 100vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.vid {
+padding: 100px;
+background-color:rgba(255, 255, 255, 0.377) ;
+border: none;
+border-radius: 100px;
+}
+.img {
+padding: 80px;
+background-color: rgba(255, 255, 255, 0.377);
+border: none;
+border-radius: 100px;
+}
+
